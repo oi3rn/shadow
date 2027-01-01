@@ -1,0 +1,6 @@
+{
+  "version": "1.0.2",
+  "jarUrl": "https://github.com/oi3rn/shadow/releases/download/v1.0.2/shadow-1.0.2.jar",
+  "sha256": "530e0599779ab02f1e23bffbfa580b5c6d7564e21554ae12e5da2329e2dec3e7",
+  "notes": "Shadow 1.0.2 beta: black-item event, auto-update, mob cast shadows, village billboard, villager lines, and fixes from Davi's 1.0.1 test."
+}
